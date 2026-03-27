@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hexora Tech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #07142a, #0b1f3a);
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    color: #4da6ff;
+}
+
+nav a {
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    color: #4da6ff;
+}
+
+.btn {
+    background: #4da6ff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    margin: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.testimonial {
+    max-width: 300px;
+}
+
+/* CONTACT */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #07142a;
+    text-align: center;
+    padding: 30px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hexora Tech</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Securing Your Digital World</h2>
+        <p>We deliver trusted cybersecurity and digital risk solutions to protect your assets.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section style="padding: 80px;">
+    <h2 style="text-align:center;">Our Services</h2>
+    <div class="services">
+        <div class="card">Digital Asset Protection</div>
+        <div class="card">Crypto Investigation</div>
+        <div class="card">Cyber Threat Analysis</div>
+        <div class="card">Security Consulting</div>
+    </div>
+</section>
+
+<section style="padding: 80px;">
+    <h2 style="text-align:center;">What Clients Say</h2>
+    <div class="testimonials">
+        <div class="card testimonial">"Professional and reliable service." ⭐⭐⭐⭐⭐</div>
+        <div class="card testimonial">"Helped me understand my situation clearly." ⭐⭐⭐⭐⭐</div>
+        <div class="card testimonial">"Very transparent and supportive team." ⭐⭐⭐⭐⭐</div>
+    </div>
+</section>
+
+<section style="padding: 80px;">
+    <h2 style="text-align:center;">Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+
+    <p style="text-align:center;">📞 +1 (248) 554-7777</p>
+    <p style="text-align:center;">📧 hexorahacks@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Hexora Tech | Recovery. Security. Trust.</p>
+</footer>
+
+<a href="https://wa.me/12485547777" class="whatsapp">💬</a>
+
+</body>
+</html>
